@@ -668,6 +668,10 @@ tests/checks/acpi-battery-config.sh
                               # supply/ (fogproject#2802). Also asserts that
                               # CONFIG_PM, SUSPEND, HIBERNATION and INTEL_IDLE
                               # stay off on x64/x86 (arm64 needs CONFIG_PM)
+tests/checks/think-lmi-config.sh
+                              # x64/x86 build in Lenovo BIOS WMI support; -b
+                              # requires both post-Kconfig build configs too
+                              # (fogproject#3137)
 tests/checks/initrd-format.sh
                               # the init image build.sh publishes for each arch
                               # (rootfs.ext2.xz on x64/x86, rootfs.cpio.gz on
